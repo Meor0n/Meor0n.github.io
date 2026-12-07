@@ -1,13 +1,13 @@
 # Vladyslav Hunchak · Unity Developer
 
-Portfolio site: https://meor0n.github.io/ (Ukrainian version: https://meor0n.github.io/uk/)
+Portfolio site: https://meor0n.github.io/ (Ukrainian version: https://meor0n.github.io/ua/)
 
 Static HTML, CSS and JavaScript. No build step, no dependencies.
 
 ## Files
 
 - `index.html`: English page
-- `uk/index.html`: Ukrainian page
+- `ua/index.html`: Ukrainian page
 - `assets/style.css`, `assets/main.js`: styles and scripts shared by both pages
 - `img/`: game header images from the Steam store pages
 - `video/`: showcase videos (H.264) and their poster frames
