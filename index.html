@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vladyslav Hunchak · Unity Developer</title>
+  <meta name="description" content="Unity developer with 5 years of experience: gameplay, multiplayer on Unity Netcode, console ports for PlayStation, Xbox and Nintendo Switch, mobile and PC VR.">
+  <meta property="og:title" content="Vladyslav Hunchak · Unity Developer">
+  <meta property="og:description" content="Gameplay and multiplayer programmer. Shipped games on PlayStation, Xbox, Nintendo Switch, PC, mobile and PC VR.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="img/dear-passengers.jpg">
+  <meta name="theme-color" content="#0d1117">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2322d3ee'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='28' font-weight='700' text-anchor='middle' fill='%230d1117'%3EVH%3C/text%3E%3C/svg%3E">
+  <script>
+    // Pick the theme before the first paint: saved choice first, then the system setting.
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (t !== 'light' && t !== 'dark') t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <link rel="alternate" hreflang="en" href="./">
+  <link rel="alternate" hreflang="uk" href="uk/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400..800&display=swap">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top">Vladyslav <span>Hunchak</span></a>
+    <nav aria-label="Sections">
+      <ul id="nav-menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#showcase">Showcase</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#games">Games</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <a class="icon-btn lang-switch" href="uk/" hreflang="uk" lang="uk" aria-label="Українська версія">UA</a>
+      <button class="icon-btn theme-toggle" type="button" aria-label="Switch to light theme">
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 100 10 5 5 0 000-10zm0-5l1 3h-2l1-3zm0 20l-1-3h2l-1 3zM2 12l3-1v2l-3-1zm20 0l-3 1v-2l3 1zM4.9 4.9l2.8 1.4-1.4 1.4-1.4-2.8zm14.2 14.2l-2.8-1.4 1.4-1.4 1.4 2.8zM4.9 19.1l1.4-2.8 1.4 1.4-2.8 1.4zM19.1 4.9l-1.4 2.8-1.4-1.4 2.8-1.4z"/></svg>
+      </button>
+      <button class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Unity Developer</p>
+      <h1>Vladyslav Hunchak</h1>
+      <p class="headline">I build <strong>gameplay and multiplayer</strong> in Unity and ship it to <strong>PlayStation, Xbox, Nintendo Switch, PC, mobile and PC&nbsp;VR</strong>.</p>
+      <p class="location">Kyiv, Ukraine · Remote</p>
+      <div class="actions">
+        <a class="btn primary" href="https://t.me/Meor0n" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.9 4.3l-3.2 15.1c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13.1l-4.8-1.5c-1-.3-1.1-1 .2-1.5L20.5 2.9c.9-.3 1.6.2 1.4 1.4z"/></svg>
+          Telegram
+        </a>
+        <a class="btn" href="Vladyslav-Hunchak-Resume.pdf" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8l-6-6zm-1 7V3.5L18.5 9H13zM8 13h8v2H8v-2zm0 4h8v2H8v-2z"/></svg>
+          Resume (PDF)
+        </a>
+        <a class="btn" href="https://www.linkedin.com/in/vladyslav-hunchak-71847a218" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 2H3.6C2.7 2 2 2.7 2 3.6v16.8c0 .9.7 1.6 1.6 1.6h16.8c.9 0 1.6-.7 1.6-1.6V3.6c0-.9-.7-1.6-1.6-1.6zM8 19H5V9h3v10zM6.5 7.7a1.7 1.7 0 110-3.5 1.7 1.7 0 010 3.5zM19 19h-3v-4.9c0-1.2 0-2.7-1.6-2.7-1.7 0-1.9 1.3-1.9 2.6v5h-3V9h2.9v1.4c.4-.8 1.4-1.6 2.9-1.6 3.1 0 3.7 2 3.7 4.7V19z"/></svg>
+          LinkedIn
+        </a>
+        <a class="btn" href="mailto:gunchak.vladyslav@gmail.com">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          Email me
+        </a>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><b>5 years</b><span>in Unity development</span></div>
+        <div class="stat"><b>3 consoles</b><span>PlayStation, Xbox, Switch</span></div>
+        <div class="stat"><b>3 ports</b><span>shipped to console and mobile</span></div>
+        <div class="stat"><b>2M+</b><span>Steam wishlists on Dear Passengers</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- About -->
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head"><span class="num">01</span><h2>About</h2></div>
+      <div class="about">
+        <div>
+          <p>I have worked with Unity for 5 years, on PlayStation, Xbox, Nintendo Switch, PC, mobile and PC&nbsp;VR. I designed a multiplayer architecture on Unity Netcode and expanded the one in Dear Passengers (2M+ Steam wishlists). I also built config-driven systems that designers extend without code and led a developer through code reviews.</p>
+          <p>In a studio of two developers I shipped 3 ports and took one through Sony, Microsoft and Nintendo certification with PSN, Xbox GDK and Steamworks. On mobile I integrated in-app purchases and the Facebook and Google SDKs, and got a PC game running at 45–60 FPS on budget phones. I use the Unity Profiler, Frame Debugger and Memory Profiler to find bottlenecks, and fix them with GPU instancing, mesh baking and Addressables.</p>
+          <p>With Claude, Codex and my own agent skills I turn a game idea into a playable prototype in 1–2 days.</p>
+        </div>
+        <aside class="facts" aria-label="Quick facts">
+          <dl>
+            <dt>Role</dt><dd>Unity Developer</dd>
+            <dt>Focus</dt><dd>Gameplay, multiplayer, porting</dd>
+            <dt>Platforms</dt><dd>PS, Xbox, Switch, PC, Android, iOS, PC&nbsp;VR</dd>
+            <dt>Based in</dt><dd>Kyiv, Ukraine</dd>
+            <dt>Work</dt><dd>Remote</dd>
+            <dt>Contact</dt><dd><a href="https://t.me/Meor0n" target="_blank" rel="noopener">Telegram @Meor0n</a></dd>
+            <dt>Languages</dt><dd>Ukrainian (native), English (B1)</dd>
+          </dl>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Showcase -->
+  <section id="showcase">
+    <div class="wrap">
+      <div class="section-head"><span class="num">02</span><h2>Showcase</h2></div>
+      <div class="demos">
+
+        <article class="demo wide">
+          <div class="demo-media">
+            <figure class="clip">
+              <video src="video/ai-prototype.mp4" poster="video/ai-prototype.jpg" muted loop playsinline preload="none" aria-label="Gameplay of the gravity gun base defense prototype"></video>
+            </figure>
+          </div>
+          <div class="demo-body">
+            <span class="demo-kicker">Prototype · 10 hours</span>
+            <h3>Gravity gun base defense</h3>
+            <p>A first-person prototype I built at home in 10 hours with Claude Code and the Unity CLI, on top of free assets. You grab shopping carts, barriers and cars with a gravity gun and throw them at waves of monsters, earn coins and buy upgrades between waves.</p>
+            <div class="tags"><span class="tag">Claude Code</span><span class="tag">Unity CLI</span><span class="tag">Physics</span><span class="tag">Wave system</span><span class="tag">Upgrades</span></div>
+          </div>
+        </article>
+
+        <article class="demo">
+          <div class="demo-media pair">
+            <figure class="clip">
+              <video src="video/blackhole-forming.mp4" poster="video/blackhole-forming.jpg" muted loop playsinline preload="none" aria-label="A star falls into a black hole and forms an accretion disk"></video>
+              <figcaption>Forming</figcaption>
+            </figure>
+            <figure class="clip">
+              <video src="video/blackhole-showcase.mp4" poster="video/blackhole-showcase.jpg" muted loop playsinline preload="none" aria-label="Finished black hole with a lensed accretion disk"></video>
+              <figcaption>Final</figcaption>
+            </figure>
+          </div>
+          <div class="demo-body">
+            <span class="demo-kicker">Shader · HLSL, URP</span>
+            <h3>Black hole with gravitational lensing</h3>
+            <p>A raymarched black hole I wrote in HLSL for URP. Each pixel traces a light ray that bends around the event horizon, and the shader re-samples the scene behind the hole along that curved path.</p>
+            <p>The accretion disk is volumetric: 3D noise, Keplerian rotation, Doppler beaming and gravitational redshift. One Progress parameter takes the whole effect from a forming state to its final look. A Particle System tears the star apart as it falls in.</p>
+            <div class="tags"><span class="tag">HLSL</span><span class="tag">Raymarching</span><span class="tag">Gravitational lensing</span><span class="tag">Volumetrics</span><span class="tag">URP</span><span class="tag">Particle System</span></div>
+          </div>
+        </article>
+
+        <article class="demo">
+          <div class="demo-media">
+            <figure class="clip boxed" style="--poster: url('video/meat-shader.jpg')">
+              <video src="video/meat-shader.mp4" poster="video/meat-shader.jpg" muted loop playsinline preload="none" aria-label="Organic tissue grows over a metal hatch and recedes"></video>
+            </figure>
+          </div>
+          <div class="demo-body">
+            <span class="demo-kicker">Shader · HLSL, URP</span>
+            <h3>Flesh growth</h3>
+            <p>A URP shader that grows wet organic tissue over any object. It goes on as a second material, so the object keeps its own, and one parameter spreads the growth outward with tendrils, a slimy front and a dark stain around it.</p>
+            <p>Triplanar projection with parallax gives the tissue depth without extra geometry. A clear-coat layer makes the slime film, wrapped lighting fakes subsurface scattering, and the vessels pulse with a heartbeat. A tessellated variant adds real displacement on dense meshes.</p>
+            <div class="tags"><span class="tag">HLSL</span><span class="tag">Triplanar</span><span class="tag">Parallax</span><span class="tag">Clear coat</span><span class="tag">Tessellation</span><span class="tag">URP</span></div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience">
+    <div class="wrap">
+      <div class="section-head"><span class="num">03</span><h2>Experience</h2></div>
+      <div class="exp-layout">
+      <ol class="timeline">
+
+        <li class="job">
+          <div class="job-head">
+            <h3>Unity Developer · <span class="job-company">Flexus Games</span></h3>
+            <span class="job-dates">Aug 2024 – Dec 2026</span>
+          </div>
+          <p class="job-context">Product game company</p>
+          <ul>
+            <li>Designed a multiplayer architecture on Unity Netcode for an internal project under NDA. Expanded the host-authoritative architecture of <a href="https://store.steampowered.com/app/4534960/" target="_blank" rel="noopener">Dear Passengers</a> (2M+ Steam wishlists): airplane flight physics and ragdolls synced through rigidbody interpolation, plus player movement sync.</li>
+            <li>Led a developer: introduced coding standards and ran code reviews.</li>
+            <li>Moved gameplay code to a component-based architecture and broke up god classes that violated SOLID, so new features plug in and combine with existing mechanics without rewriting old code. Built new systems on the project's bootstrap and VContainer DI setup.</li>
+            <li>Designed data-oriented gameplay systems: designers add or change an object's parameters from the Inspector and its behavior follows, with no programmer help. Includes an IStat-based stat system with reactive parameters and a generic building and ability system, on an ECS-style architecture.</li>
+            <li>Built playable prototypes of new game concepts, with game feel and VFX, in 1–2 days instead of 5–10, using Claude and Codex with custom agent skills. Pitched gameplay ideas that were approved for production.</li>
+            <li>Developed playable ads with Unity Luna for user acquisition campaigns.</li>
+          </ul>
+        </li>
+
+        <li class="job">
+          <div class="job-head">
+            <h3>Unity Developer · <span class="job-company">Two Cakes Studio</span></h3>
+            <span class="job-dates">Jul 2022 – Apr 2024</span>
+          </div>
+          <p class="job-context">In-house titles and outsourced ports · Team of 2 developers</p>
+          <ul>
+            <li>Shipped 3 ports from PC to PlayStation, Xbox, Nintendo Switch, Android and iOS, and built 2 upcoming in-house games for PC and PC&nbsp;VR.</li>
+            <li>Took <a href="https://store.steampowered.com/app/661040/" target="_blank" rel="noopener">Time Trap: Hidden Objects</a> through Sony, Microsoft and Nintendo certification and optimized it for Switch hardware.</li>
+            <li>Raised performance of <a href="https://store.steampowered.com/app/1717570/" target="_blank" rel="noopener">Pompom</a> to 45–60 FPS on budget phones by rewriting a legacy pixel shader.</li>
+            <li>Did about 70% of the development of <a href="https://store.steampowered.com/app/2349260/" target="_blank" rel="noopener">Fishing Stories</a> and built VR interaction for <a href="https://store.steampowered.com/app/2067120/" target="_blank" rel="noopener">Jurassic Lab</a>.</li>
+          </ul>
+        </li>
+
+        <li class="job">
+          <div class="job-head">
+            <h3>Junior Unity Developer · <span class="job-company">24 Play</span></h3>
+            <span class="job-dates">Aug 2021 – May 2022</span>
+          </div>
+          <p class="job-context">Mobile games</p>
+          <ul>
+            <li>Built 8–10 hyper-casual prototypes for market testing and released 3 games on Google Play.</li>
+            <li>Integrated art, created VFX and improved game feel.</li>
+          </ul>
+        </li>
+
+      </ol>
+        <aside class="skills-aside" id="skills" aria-label="Skills">
+          <details class="skills-box" open>
+            <summary>
+              <span class="skills-title">Skills and tools</span>
+              <span class="skills-hint">Show all</span>
+              <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5H7z"/></svg>
+            </summary>
+            <div class="skills-list">
+            <div class="sk">
+              <h3>Core</h3>
+              <div class="chips"><span class="chip">C#</span><span class="chip">Unity</span><span class="chip">URP</span> <span class="chip">Component-based architecture</span><span class="chip">SOLID</span></div>
+            </div>
+            <div class="sk">
+              <h3>Architecture</h3>
+              <div class="chips"><span class="chip">ECS (Unity Entities, Entitas)</span> <span class="chip">VContainer</span><span class="chip">Zenject</span> <span class="chip">UniTask</span> <span class="chip">ScriptableObjects</span><span class="chip">Data-driven design</span></div>
+            </div>
+            <div class="sk">
+              <h3>Multiplayer and platforms</h3>
+              <div class="chips"><span class="chip">Unity Netcode</span> <span class="chip">PlayStation, Xbox, Switch porting</span> <span class="chip">Console certification</span> <span class="chip">PC&nbsp;VR (OpenXR)</span> <span class="chip">Android, iOS</span><span class="chip">IAP</span></div>
+            </div>
+            <div class="sk">
+              <h3>Graphics and performance</h3>
+              <div class="chips"><span class="chip">Shader Graph</span><span class="chip">Custom shaders</span> <span class="chip">URP Render Features</span> <span class="chip">VFX Graph</span><span class="chip">Particle System</span> <span class="chip">Profiler, Frame Debugger</span> <span class="chip">GPU instancing</span><span class="chip">Addressables</span></div>
+            </div>
+            <div class="sk">
+              <h3>Tools</h3>
+              <div class="chips"><span class="chip">Custom editor tools</span> <span class="chip">Git, GitHub</span><span class="chip">Jira</span> <span class="chip">FMOD</span><span class="chip">DOTween</span> <span class="chip">Unity Luna</span><span class="chip">Unity CLI</span></div>
+            </div>
+            <div class="sk">
+              <h3>AI-assisted development</h3>
+              <div class="chips"><span class="chip">Claude</span><span class="chip">Codex</span> <span class="chip">Custom agent skills</span> <span class="chip">MCP bridges to the Unity Editor</span></div>
+            </div>
+            <div class="sk">
+              <h3>Process</h3>
+              <div class="chips"><span class="chip">Agile</span><span class="chip">Scrum</span> <span class="chip">Code review</span><span class="chip">Leading a developer</span></div>
+            </div>
+            </div>
+          </details>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Games -->
+  <section id="games">
+    <div class="wrap">
+      <div class="section-head"><span class="num">04</span><h2>Games</h2></div>
+      <div class="games">
+
+        <article class="game featured">
+          <div class="cover">
+            <img src="img/dear-passengers.jpg" alt="Dear Passengers key art" loading="lazy" width="460" height="215">
+            <span class="badge hot">2M+ wishlists</span>
+          </div>
+          <div class="game-body">
+            <span class="game-genre">Online co-op · Action</span>
+            <h3>Dear Passengers</h3>
+            <div class="game-meta">Flexus Games · PC · In development</div>
+            <p class="game-about">Co-op game where you and your friends crew the world's worst airline while the plane falls apart around you.</p>
+            <div class="game-role"><span>My role</span>Multiplayer: flight physics and ragdoll sync</div>
+            <div class="tags"><span class="tag">Unity Netcode</span><span class="tag">Host-authoritative</span><span class="tag">Rigidbody interpolation</span><span class="tag">Ragdoll sync</span><span class="tag">Flight physics</span><span class="tag">Player movement sync</span></div>
+            <a class="store" href="https://store.steampowered.com/app/4534960/" target="_blank" rel="noopener">View on Steam →</a>
+          </div>
+        </article>
+
+        <article class="game">
+          <div class="cover">
+            <img src="img/fishing-stories.jpg" alt="Fishing Stories key art" loading="lazy" width="460" height="215">
+            <span class="badge">Upcoming</span>
+          </div>
+          <div class="game-body">
+            <span class="game-genre">Fishing · RPG · Simulation</span>
+            <h3>Fishing Stories</h3>
+            <div class="game-meta">Two Cakes Studio · PC</div>
+            <p class="game-about">Single-player fishing game about fulfilling a grandfather's dream of catching mysterious fish.</p>
+            <div class="game-role"><span>My role</span>Core developer, about 70% of development</div>
+            <div class="tags"><span class="tag">Tension-based minigame</span><span class="tag">Boat physics</span><span class="tag">Quest editor</span><span class="tag">Mesh baking</span><span class="tag">GPU instancing</span></div>
+            <a class="store" href="https://store.steampowered.com/app/2349260/" target="_blank" rel="noopener">View on Steam →</a>
+          </div>
+        </article>
+
+        <article class="game">
+          <div class="cover">
+            <img src="img/jurassic-lab.jpg" alt="Jurassic Lab: Dinosarium DNA key art" loading="lazy" width="460" height="215">
+            <span class="badge">Upcoming · VR</span>
+          </div>
+          <div class="game-body">
+            <span class="game-genre">VR · Simulation</span>
+            <h3>Jurassic Lab: Dinosarium DNA</h3>
+            <div class="game-meta">Two Cakes Studio · PC&nbsp;VR</div>
+            <p class="game-about">Assemble dinosaur skeletons from found bones in a future lab, then bring the dinosaurs to life.</p>
+            <div class="game-role"><span>My role</span>VR interaction and gameplay</div>
+            <div class="tags"><span class="tag">OpenXR</span><span class="tag">Physics interaction</span><span class="tag">ECS</span><span class="tag">Entitas</span><span class="tag">Stable 90 FPS</span></div>
+            <a class="store" href="https://store.steampowered.com/app/2067120/" target="_blank" rel="noopener">View on Steam →</a>
+          </div>
+        </article>
+
+        <article class="game">
+          <div class="cover">
+            <img src="img/time-trap.jpg" alt="Time Trap: Hidden Objects key art" loading="lazy" width="460" height="215">
+            <span class="badge">Console port</span>
+          </div>
+          <div class="game-body">
+            <span class="game-genre">Hidden object · Puzzle</span>
+            <h3>Time Trap: Hidden Objects</h3>
+            <div class="game-meta">Two Cakes Studio · PlayStation, Xbox, Switch, PC, Android</div>
+            <p class="game-about">Hidden-object mystery in a post-apocalyptic town: search detailed scenes and solve puzzles to find a missing journalist.</p>
+            <div class="game-role"><span>My role</span>Console port and certification</div>
+            <div class="tags"><span class="tag">PSN</span><span class="tag">Xbox GDK</span><span class="tag">Nintendo Switch</span><span class="tag">Steamworks</span><span class="tag">Achievements</span><span class="tag">Save/load</span><span class="tag">Certification</span></div>
+            <a class="store" href="https://store.steampowered.com/app/661040/" target="_blank" rel="noopener">View on Steam →</a>
+          </div>
+        </article>
+
+        <article class="game">
+          <div class="cover">
+            <img src="img/pompom.jpg" alt="Pompom: The Great Space Rescue key art" loading="lazy" width="460" height="215">
+            <span class="badge">Mobile port</span>
+          </div>
+          <div class="game-body">
+            <span class="game-genre">Puzzle platformer</span>
+            <h3>Pompom: The Great Space Rescue</h3>
+            <div class="game-meta">Two Cakes Studio · PC, Android, iOS</div>
+            <p class="game-about">The hamster runs on his own. You place blocks, springs and cannons to build him a safe path.</p>
+            <div class="game-role"><span>My role</span>Mobile port and optimization</div>
+            <div class="tags"><span class="tag">Android</span><span class="tag">iOS</span><span class="tag">Pixel shader rewrite</span><span class="tag">Touch controls</span><span class="tag">IAP</span><span class="tag">Facebook SDK</span><span class="tag">Google SDK</span></div>
+            <a class="store" href="https://store.steampowered.com/app/1717570/" target="_blank" rel="noopener">View on Steam →</a>
+          </div>
+        </article>
+
+        <article class="game">
+          <div class="cover">
+            <img src="img/ugly.jpg" alt="Ugly key art" loading="lazy" width="460" height="215">
+            <span class="badge">Mobile port</span>
+          </div>
+          <div class="game-body">
+            <span class="game-genre">Puzzle platformer</span>
+            <h3>Ugly</h3>
+            <div class="game-meta">Two Cakes Studio · PC, Android, iOS</div>
+            <p class="game-about">Dark puzzle platformer about a nobleman facing his past, built around a mirror mechanic.</p>
+            <div class="game-role"><span>My role</span>Mobile port</div>
+            <div class="tags"><span class="tag">Android</span><span class="tag">iOS</span><span class="tag">Touch controls</span><span class="tag">Gamepad detection</span><span class="tag">Mobile UI</span><span class="tag">IAP</span></div>
+            <a class="store" href="https://store.steampowered.com/app/1983220/" target="_blank" rel="noopener">View on Steam →</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education">
+    <div class="wrap">
+      <div class="section-head"><span class="num">05</span><h2>Education and languages</h2></div>
+      <div class="edu">
+        <div class="skill-group">
+          <h3>Bachelor of Engineering, Software Development</h3>
+          <p>Dnipro National University of Rail Transport</p>
+          <p>2019</p>
+        </div>
+        <div class="skill-group">
+          <h3>Languages</h3>
+          <p>Ukrainian: native</p>
+          <p>English: intermediate (B1)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>Let's talk</h2>
+      <p>I'm open to remote Unity roles in gameplay, multiplayer or porting. Telegram is the fastest way to reach me.</p>
+      <div class="actions">
+        <a class="btn primary" href="https://t.me/Meor0n" target="_blank" rel="noopener">Telegram</a>
+        <a class="btn" href="mailto:gunchak.vladyslav@gmail.com">Email me</a>
+        <a class="btn" href="https://www.linkedin.com/in/vladyslav-hunchak-71847a218" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="Vladyslav-Hunchak-Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Vladyslav Hunchak · Game images © their publishers, from Steam store pages</div>
+</footer>
+
+<script src="assets/main.js"></script>
+
+</body>
+</html>

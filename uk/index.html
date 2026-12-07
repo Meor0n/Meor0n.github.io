@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Владислав Гунчак · Unity-розробник</title>
+  <meta name="description" content="Unity-розробник із 5 роками досвіду: геймплей, мультиплеєр на Unity Netcode, портування на PlayStation, Xbox і Nintendo Switch, мобільні платформи та PC VR.">
+  <meta property="og:title" content="Владислав Гунчак · Unity-розробник">
+  <meta property="og:description" content="Геймплей- і мультиплеєр-програміст. Випускав ігри на PlayStation, Xbox, Nintendo Switch, PC, мобільних платформах і PC VR.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="../img/dear-passengers.jpg">
+  <meta name="theme-color" content="#0d1117">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2322d3ee'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='28' font-weight='700' text-anchor='middle' fill='%230d1117'%3EVH%3C/text%3E%3C/svg%3E">
+  <script>
+    // Pick the theme before the first paint: saved choice first, then the system setting.
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (t !== 'light' && t !== 'dark') t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <link rel="alternate" hreflang="en" href="../">
+  <link rel="alternate" hreflang="uk" href="./">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400..800&display=swap">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top">Владислав <span>Гунчак</span></a>
+    <nav aria-label="Розділи">
+      <ul id="nav-menu">
+        <li><a href="#about">Про мене</a></li>
+        <li><a href="#showcase">Роботи</a></li>
+        <li><a href="#experience">Досвід</a></li>
+        <li><a href="#games">Ігри</a></li>
+        <li><a href="#contact">Контакти</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <a class="icon-btn lang-switch" href="../" hreflang="en" lang="en" aria-label="English version">EN</a>
+      <button class="icon-btn theme-toggle" type="button" aria-label="Увімкнути світлу тему">
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 100 10 5 5 0 000-10zm0-5l1 3h-2l1-3zm0 20l-1-3h2l-1 3zM2 12l3-1v2l-3-1zm20 0l-3 1v-2l3 1zM4.9 4.9l2.8 1.4-1.4 1.4-1.4-2.8zm14.2 14.2l-2.8-1.4 1.4-1.4 1.4 2.8zM4.9 19.1l1.4-2.8 1.4 1.4-2.8 1.4zM19.1 4.9l-1.4 2.8-1.4-1.4 2.8-1.4z"/></svg>
+      </button>
+      <button class="icon-btn menu-toggle" type="button" aria-label="Відкрити меню" aria-expanded="false" aria-controls="nav-menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Unity-розробник</p>
+      <h1>Владислав Гунчак</h1>
+      <p class="headline">Створюю <strong>геймплей і мультиплеєр</strong> на Unity та випускаю ігри на <strong>PlayStation, Xbox, Nintendo Switch, PC, мобільних платформах і PC&nbsp;VR</strong>.</p>
+      <p class="location">Київ, Україна · Віддалена робота</p>
+      <div class="actions">
+        <a class="btn primary" href="https://t.me/Meor0n" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.9 4.3l-3.2 15.1c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13.1l-4.8-1.5c-1-.3-1.1-1 .2-1.5L20.5 2.9c.9-.3 1.6.2 1.4 1.4z"/></svg>
+          Telegram
+        </a>
+        <a class="btn" href="../Vladyslav-Hunchak-Resume-UA.pdf" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8l-6-6zm-1 7V3.5L18.5 9H13zM8 13h8v2H8v-2zm0 4h8v2H8v-2z"/></svg>
+          Резюме (PDF)
+        </a>
+        <a class="btn" href="https://www.linkedin.com/in/vladyslav-hunchak-71847a218" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 2H3.6C2.7 2 2 2.7 2 3.6v16.8c0 .9.7 1.6 1.6 1.6h16.8c.9 0 1.6-.7 1.6-1.6V3.6c0-.9-.7-1.6-1.6-1.6zM8 19H5V9h3v10zM6.5 7.7a1.7 1.7 0 110-3.5 1.7 1.7 0 010 3.5zM19 19h-3v-4.9c0-1.2 0-2.7-1.6-2.7-1.7 0-1.9 1.3-1.9 2.6v5h-3V9h2.9v1.4c.4-.8 1.4-1.6 2.9-1.6 3.1 0 3.7 2 3.7 4.7V19z"/></svg>
+          LinkedIn
+        </a>
+        <a class="btn" href="mailto:gunchak.vladyslav@gmail.com">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          Написати на пошту
+        </a>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><b>5 років</b><span>розробки на Unity</span></div>
+        <div class="stat"><b>3 консолі</b><span>PlayStation, Xbox, Switch</span></div>
+        <div class="stat"><b>3 порти</b><span>випущено на консолі й мобільні</span></div>
+        <div class="stat"><b>2 млн+</b><span>вішлистів Dear Passengers у Steam</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- About -->
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head"><span class="num">01</span><h2>Про мене</h2></div>
+      <div class="about">
+        <div>
+          <p>Працюю з Unity 5 років: PlayStation, Xbox, Nintendo Switch, PC, мобільні платформи та PC&nbsp;VR. Спроєктував мультиплеєрну архітектуру на Unity Netcode, а в Dear Passengers (2 млн+ вішлистів у Steam) доповнив наявну. Також створив системи на конфігах, які дизайнери розширюють без коду, менторив розробника й проводив для нього код-рев'ю.</p>
+          <p>У студії з двох розробників випустив 3 порти й провів один із них через сертифікацію Sony, Microsoft і Nintendo з інтеграцією PSN, Xbox GDK і Steamworks. На мобільних платформах інтегрував внутрішньоігрові покупки, Facebook SDK і Google SDK, а PC-гру розігнав до 45–60 FPS на бюджетних смартфонах. Використовую Unity Profiler, Frame Debugger і Memory Profiler, щоб знаходити вузькі місця, а усуваю їх за допомогою GPU instancing, mesh baking і Addressables.</p>
+          <p>З Claude, Codex і власними agent skills за 1–2 дні перетворюю ідею гри на прототип, у який уже можна грати.</p>
+        </div>
+        <aside class="facts" aria-label="Коротко про мене">
+          <dl>
+            <dt>Роль</dt><dd>Unity-розробник</dd>
+            <dt>Напрям</dt><dd>Геймплей, мультиплеєр, портування</dd>
+            <dt>Платформи</dt><dd>PS, Xbox, Switch, PC, Android, iOS, PC&nbsp;VR</dd>
+            <dt>Місто</dt><dd>Київ, Україна</dd>
+            <dt>Формат</dt><dd>Віддалено</dd>
+            <dt>Зв'язок</dt><dd><a href="https://t.me/Meor0n" target="_blank" rel="noopener">Telegram @Meor0n</a></dd>
+            <dt>Мови</dt><dd>Українська (рідна), англійська (B1)</dd>
+          </dl>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Showcase -->
+  <section id="showcase">
+    <div class="wrap">
+      <div class="section-head"><span class="num">02</span><h2>Роботи</h2></div>
+      <div class="demos">
+
+        <article class="demo wide">
+          <div class="demo-media">
+            <figure class="clip">
+              <video src="../video/ai-prototype.mp4" poster="../video/ai-prototype.jpg" muted loop playsinline preload="none" aria-label="Геймплей прототипу: захист бази з гравіпушкою"></video>
+            </figure>
+          </div>
+          <div class="demo-body">
+            <span class="demo-kicker">Прототип · 10 годин</span>
+            <h3>Захист бази з гравіпушкою</h3>
+            <p>Прототип гри від першої особи, який я зробив удома за 10 годин із Claude Code та Unity CLI на безкоштовних асетах. Гравіпушкою хапаєш візки із супермаркету, загородження й машини та жбурляєш їх у хвилі монстрів, а між хвилями заробляєш монети й купуєш апгрейди.</p>
+            <div class="tags"><span class="tag">Claude Code</span><span class="tag">Unity CLI</span><span class="tag">Фізика</span><span class="tag">Система хвиль</span><span class="tag">Апгрейди</span></div>
+          </div>
+        </article>
+
+        <article class="demo">
+          <div class="demo-media pair">
+            <figure class="clip">
+              <video src="../video/blackhole-forming.mp4" poster="../video/blackhole-forming.jpg" muted loop playsinline preload="none" aria-label="Зірка падає в чорну діру й утворює акреційний диск"></video>
+              <figcaption>Формування</figcaption>
+            </figure>
+            <figure class="clip">
+              <video src="../video/blackhole-showcase.mp4" poster="../video/blackhole-showcase.jpg" muted loop playsinline preload="none" aria-label="Готова чорна діра з акреційним диском, викривленим гравітаційною лінзою"></video>
+              <figcaption>Результат</figcaption>
+            </figure>
+          </div>
+          <div class="demo-body">
+            <span class="demo-kicker">Шейдер · HLSL, URP</span>
+            <h3>Чорна діра з гравітаційним лінзуванням</h3>
+            <p>Чорна діра на raymarching, яку я написав на HLSL для URP. Для кожного пікселя шейдер трасує промінь світла, що огинає горизонт подій, і бере зображення сцени позаду діри вздовж цієї викривленої траєкторії.</p>
+            <p>Акреційний диск об'ємний: 3D-шум, кеплерівське обертання, доплерівське підсилення яскравості та гравітаційне червоне зміщення. Один параметр Progress переводить увесь ефект від стадії формування до фінального вигляду. Зірку, що падає в діру, розриває Particle System.</p>
+            <div class="tags"><span class="tag">HLSL</span><span class="tag">Raymarching</span><span class="tag">Гравітаційне лінзування</span><span class="tag">Об'ємний рендеринг</span><span class="tag">URP</span><span class="tag">Particle System</span></div>
+          </div>
+        </article>
+
+        <article class="demo">
+          <div class="demo-media">
+            <figure class="clip boxed" style="--poster: url('../video/meat-shader.jpg')">
+              <video src="../video/meat-shader.mp4" poster="../video/meat-shader.jpg" muted loop playsinline preload="none" aria-label="Органічна тканина розростається по металевому люку й відступає"></video>
+            </figure>
+          </div>
+          <div class="demo-body">
+            <span class="demo-kicker">Шейдер · HLSL, URP</span>
+            <h3>Розростання плоті</h3>
+            <p>URP-шейдер, який нарощує вологу органічну тканину на будь-якому об'єкті. Він накладається другим матеріалом, тож об'єкт зберігає свій, а один параметр розганяє наріст назовні: зі щупальцями, слизьким краєм і темною плямою довкола.</p>
+            <p>Трипланарна проєкція з паралаксом дає тканині глибину без додаткової геометрії. Шар clear coat створює плівку слизу, wrap-освітлення імітує підповерхневе розсіювання, а судини пульсують у ритмі серця. Варіант із тесселяцією додає справжнє зміщення вершин на щільних мешах.</p>
+            <div class="tags"><span class="tag">HLSL</span><span class="tag">Трипланарна проєкція</span><span class="tag">Паралакс</span><span class="tag">Clear coat</span><span class="tag">Тесселяція</span><span class="tag">URP</span></div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience">
+    <div class="wrap">
+      <div class="section-head"><span class="num">03</span><h2>Досвід</h2></div>
+      <div class="exp-layout">
+      <ol class="timeline">
+
+        <li class="job">
+          <div class="job-head">
+            <h3>Unity-розробник · <span class="job-company">Flexus Games</span></h3>
+            <span class="job-dates">серпень 2024 – грудень 2026</span>
+          </div>
+          <p class="job-context">Продуктова ігрова компанія</p>
+          <ul>
+            <li>Спроєктував мультиплеєрну архітектуру на Unity Netcode для внутрішнього проєкту під NDA. Доповнив host-authoritative архітектуру <a href="https://store.steampowered.com/app/4534960/" target="_blank" rel="noopener">Dear Passengers</a> (2 млн+ вішлистів у Steam): синхронізація фізики польоту літака й регдолів через інтерполяцію rigidbody, а також руху гравців.</li>
+            <li>Керував роботою розробника: запровадив стандарти коду й проводив код-рев'ю.</li>
+            <li>Перевів геймплейний код на компонентну архітектуру й розбив god-класи, що порушували SOLID. Тепер нові фічі підключаються й поєднуються з наявними механіками без переписування старого коду. Нові системи вбудовував у bootstrap проєкту з DI на VContainer.</li>
+            <li>Спроєктував data-oriented геймплейні системи: дизайнер додає чи змінює параметри об'єкта в Inspector, і поведінка підлаштовується сама, без участі програміста. Серед них система характеристик на IStat із реактивними параметрами та універсальна система будівництва й здібностей на ECS-подібній архітектурі.</li>
+            <li>Збирав іграбельні прототипи нових концепцій із game feel і VFX за 1–2 дні замість 5–10, використовуючи Claude і Codex із власними agent skills. Пропонував геймплейні ідеї, які затвердили для продакшну.</li>
+            <li>Розробляв playable-рекламу на Unity Luna для кампаній із залучення користувачів.</li>
+          </ul>
+        </li>
+
+        <li class="job">
+          <div class="job-head">
+            <h3>Unity-розробник · <span class="job-company">Two Cakes Studio</span></h3>
+            <span class="job-dates">липень 2022 – квітень 2024</span>
+          </div>
+          <p class="job-context">Власні ігри й аутсорс-портування · Команда з 2 розробників</p>
+          <ul>
+            <li>Випустив 3 порти з PC на PlayStation, Xbox, Nintendo Switch, Android та iOS і розробив 2 власні гри студії для PC та PC&nbsp;VR, які ще готуються до виходу.</li>
+            <li>Провів <a href="https://store.steampowered.com/app/661040/" target="_blank" rel="noopener">Time Trap: Hidden Objects</a> через сертифікацію Sony, Microsoft і Nintendo та оптимізував гру під залізо Switch.</li>
+            <li>Підняв продуктивність <a href="https://store.steampowered.com/app/1717570/" target="_blank" rel="noopener">Pompom</a> до 45–60 FPS на бюджетних смартфонах, переписавши застарілий піксельний шейдер.</li>
+            <li>Виконав близько 70% розробки <a href="https://store.steampowered.com/app/2349260/" target="_blank" rel="noopener">Fishing Stories</a> і зробив VR-взаємодію для <a href="https://store.steampowered.com/app/2067120/" target="_blank" rel="noopener">Jurassic Lab</a>.</li>
+          </ul>
+        </li>
+
+        <li class="job">
+          <div class="job-head">
+            <h3>Junior Unity-розробник · <span class="job-company">24 Play</span></h3>
+            <span class="job-dates">серпень 2021 – травень 2022</span>
+          </div>
+          <p class="job-context">Мобільні ігри</p>
+          <ul>
+            <li>Зробив 8–10 гіперказуальних прототипів для ринкових тестів і випустив 3 гри в Google Play.</li>
+            <li>Інтегрував арт, створював VFX і покращував game feel.</li>
+          </ul>
+        </li>
+
+      </ol>
+        <aside class="skills-aside" id="skills" aria-label="Навички">
+          <details class="skills-box" open>
+            <summary>
+              <span class="skills-title">Навички та інструменти</span>
+              <span class="skills-hint">Показати все</span>
+              <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5H7z"/></svg>
+            </summary>
+            <div class="skills-list">
+            <div class="sk">
+              <h3>Основа</h3>
+              <div class="chips"><span class="chip">C#</span><span class="chip">Unity</span><span class="chip">URP</span> <span class="chip">Компонентна архітектура</span><span class="chip">SOLID</span></div>
+            </div>
+            <div class="sk">
+              <h3>Архітектура</h3>
+              <div class="chips"><span class="chip">ECS (Unity Entities, Entitas)</span> <span class="chip">VContainer</span><span class="chip">Zenject</span> <span class="chip">UniTask</span> <span class="chip">ScriptableObjects</span><span class="chip">Data-driven підхід</span></div>
+            </div>
+            <div class="sk">
+              <h3>Мультиплеєр і платформи</h3>
+              <div class="chips"><span class="chip">Unity Netcode</span> <span class="chip">Портування на PlayStation, Xbox, Switch</span> <span class="chip">Сертифікація на консолях</span> <span class="chip">PC&nbsp;VR (OpenXR)</span> <span class="chip">Android, iOS</span><span class="chip">IAP</span></div>
+            </div>
+            <div class="sk">
+              <h3>Графіка й продуктивність</h3>
+              <div class="chips"><span class="chip">Shader Graph</span><span class="chip">Власні шейдери</span> <span class="chip">URP Render Features</span> <span class="chip">VFX Graph</span><span class="chip">Particle System</span> <span class="chip">Profiler, Frame Debugger</span> <span class="chip">GPU instancing</span><span class="chip">Addressables</span></div>
+            </div>
+            <div class="sk">
+              <h3>Інструменти</h3>
+              <div class="chips"><span class="chip">Власні editor-інструменти</span> <span class="chip">Git, GitHub</span><span class="chip">Jira</span> <span class="chip">FMOD</span><span class="chip">DOTween</span> <span class="chip">Unity Luna</span><span class="chip">Unity CLI</span></div>
+            </div>
+            <div class="sk">
+              <h3>Розробка з AI</h3>
+              <div class="chips"><span class="chip">Claude</span><span class="chip">Codex</span> <span class="chip">Власні agent skills</span> <span class="chip">MCP-мости до Unity Editor</span></div>
+            </div>
+            <div class="sk">
+              <h3>Процеси</h3>
+              <div class="chips"><span class="chip">Agile</span><span class="chip">Scrum</span> <span class="chip">Код-рев'ю</span><span class="chip">Менторство розробника</span></div>
+            </div>
+            </div>
+          </details>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Games -->
+  <section id="games">
+    <div class="wrap">
+      <div class="section-head"><span class="num">04</span><h2>Ігри</h2></div>
+      <div class="games">
+
+        <article class="game featured">
+          <div class="cover">
+            <img src="../img/dear-passengers.jpg" alt="Dear Passengers: обкладинка гри" loading="lazy" width="460" height="215">
+            <span class="badge hot">2 млн+ вішлистів</span>
+          </div>
+          <div class="game-body">
+            <span class="game-genre">Онлайн-кооператив · Екшн</span>
+            <h3>Dear Passengers</h3>
+            <div class="game-meta">Flexus Games · PC · У розробці</div>
+            <p class="game-about">Кооперативна гра, у якій ви з друзями працюєте екіпажем найгіршої авіакомпанії світу, поки літак розвалюється просто в повітрі.</p>
+            <div class="game-role"><span>Моя роль</span>Мультиплеєр: синхронізація фізики польоту й регдолів</div>
+            <div class="tags"><span class="tag">Unity Netcode</span><span class="tag">Host-authoritative</span><span class="tag">Інтерполяція rigidbody</span><span class="tag">Синхронізація регдолів</span><span class="tag">Фізика польоту</span><span class="tag">Синхронізація руху гравців</span></div>
+            <a class="store" href="https://store.steampowered.com/app/4534960/" target="_blank" rel="noopener">Сторінка в Steam →</a>
+          </div>
+        </article>
+
+        <article class="game">
+          <div class="cover">
+            <img src="../img/fishing-stories.jpg" alt="Fishing Stories: обкладинка гри" loading="lazy" width="460" height="215">
+            <span class="badge">Скоро вийде</span>
+          </div>
+          <div class="game-body">
+            <span class="game-genre">Риболовля · RPG · Симулятор</span>
+            <h3>Fishing Stories</h3>
+            <div class="game-meta">Two Cakes Studio · PC</div>
+            <p class="game-about">Одиночна гра про риболовлю: ви здійснюєте мрію дідуся й ловите таємничих риб.</p>
+            <div class="game-role"><span>Моя роль</span>Основний розробник, близько 70% розробки</div>
+            <div class="tags"><span class="tag">Міні-гра з натягом волосіні</span><span class="tag">Фізика човна</span><span class="tag">Редактор квестів</span><span class="tag">Mesh baking</span><span class="tag">GPU instancing</span></div>
+            <a class="store" href="https://store.steampowered.com/app/2349260/" target="_blank" rel="noopener">Сторінка в Steam →</a>
+          </div>
+        </article>
+
+        <article class="game">
+          <div class="cover">
+            <img src="../img/jurassic-lab.jpg" alt="Jurassic Lab: Dinosarium DNA: обкладинка гри" loading="lazy" width="460" height="215">
+            <span class="badge">Скоро вийде · VR</span>
+          </div>
+          <div class="game-body">
+            <span class="game-genre">VR · Симулятор</span>
+            <h3>Jurassic Lab: Dinosarium DNA</h3>
+            <div class="game-meta">Two Cakes Studio · PC&nbsp;VR</div>
+            <p class="game-about">У лабораторії майбутнього ви збираєте скелети динозаврів зі знайдених кісток, а потім оживляєте їх.</p>
+            <div class="game-role"><span>Моя роль</span>VR-взаємодія і геймплей</div>
+            <div class="tags"><span class="tag">OpenXR</span><span class="tag">Фізична взаємодія</span><span class="tag">ECS</span><span class="tag">Entitas</span><span class="tag">Стабільні 90 FPS</span></div>
+            <a class="store" href="https://store.steampowered.com/app/2067120/" target="_blank" rel="noopener">Сторінка в Steam →</a>
+          </div>
+        </article>
+
+        <article class="game">
+          <div class="cover">
+            <img src="../img/time-trap.jpg" alt="Time Trap: Hidden Objects: обкладинка гри" loading="lazy" width="460" height="215">
+            <span class="badge">Порт на консолі</span>
+          </div>
+          <div class="game-body">
+            <span class="game-genre">Пошук предметів · Головоломка</span>
+            <h3>Time Trap: Hidden Objects</h3>
+            <div class="game-meta">Two Cakes Studio · PlayStation, Xbox, Switch, PC, Android</div>
+            <p class="game-about">Детектив із пошуком предметів у постапокаліптичному місті: ви обшукуєте локації й розв'язуєте головоломки, щоб знайти зниклого журналіста.</p>
+            <div class="game-role"><span>Моя роль</span>Порт на консолі й сертифікація</div>
+            <div class="tags"><span class="tag">PSN</span><span class="tag">Xbox GDK</span><span class="tag">Nintendo Switch</span><span class="tag">Steamworks</span><span class="tag">Досягнення</span><span class="tag">Збереження</span><span class="tag">Сертифікація</span></div>
+            <a class="store" href="https://store.steampowered.com/app/661040/" target="_blank" rel="noopener">Сторінка в Steam →</a>
+          </div>
+        </article>
+
+        <article class="game">
+          <div class="cover">
+            <img src="../img/pompom.jpg" alt="Pompom: The Great Space Rescue: обкладинка гри" loading="lazy" width="460" height="215">
+            <span class="badge">Мобільний порт</span>
+          </div>
+          <div class="game-body">
+            <span class="game-genre">Пазл-платформер</span>
+            <h3>Pompom: The Great Space Rescue</h3>
+            <div class="game-meta">Two Cakes Studio · PC, Android, iOS</div>
+            <p class="game-about">Хом'як біжить сам, а ви ставите блоки, пружини й гармати, щоб прокласти йому безпечний шлях.</p>
+            <div class="game-role"><span>Моя роль</span>Мобільний порт і оптимізація</div>
+            <div class="tags"><span class="tag">Android</span><span class="tag">iOS</span><span class="tag">Новий піксельний шейдер</span><span class="tag">Сенсорне керування</span><span class="tag">IAP</span><span class="tag">Facebook SDK</span><span class="tag">Google SDK</span></div>
+            <a class="store" href="https://store.steampowered.com/app/1717570/" target="_blank" rel="noopener">Сторінка в Steam →</a>
+          </div>
+        </article>
+
+        <article class="game">
+          <div class="cover">
+            <img src="../img/ugly.jpg" alt="Ugly: обкладинка гри" loading="lazy" width="460" height="215">
+            <span class="badge">Мобільний порт</span>
+          </div>
+          <div class="game-body">
+            <span class="game-genre">Пазл-платформер</span>
+            <h3>Ugly</h3>
+            <div class="game-meta">Two Cakes Studio · PC, Android, iOS</div>
+            <p class="game-about">Похмурий пазл-платформер про аристократа, який мусить зустрітися зі своїм минулим. В основі гри механіка дзеркала.</p>
+            <div class="game-role"><span>Моя роль</span>Мобільний порт</div>
+            <div class="tags"><span class="tag">Android</span><span class="tag">iOS</span><span class="tag">Сенсорне керування</span><span class="tag">Визначення геймпада</span><span class="tag">Мобільний UI</span><span class="tag">IAP</span></div>
+            <a class="store" href="https://store.steampowered.com/app/1983220/" target="_blank" rel="noopener">Сторінка в Steam →</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education">
+    <div class="wrap">
+      <div class="section-head"><span class="num">05</span><h2>Освіта та мови</h2></div>
+      <div class="edu">
+        <div class="skill-group">
+          <h3>Бакалавр інженерії, розробка програмного забезпечення</h3>
+          <p>Дніпровський національний університет залізничного транспорту</p>
+          <p>2019</p>
+        </div>
+        <div class="skill-group">
+          <h3>Мови</h3>
+          <p>Українська: рідна</p>
+          <p>Англійська: середній рівень (B1)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>Поговорімо</h2>
+      <p>Шукаю віддалену роботу Unity-розробником: геймплей, мультиплеєр або портування. Найшвидше відповідаю в Telegram.</p>
+      <div class="actions">
+        <a class="btn primary" href="https://t.me/Meor0n" target="_blank" rel="noopener">Telegram</a>
+        <a class="btn" href="mailto:gunchak.vladyslav@gmail.com">Написати на пошту</a>
+        <a class="btn" href="https://www.linkedin.com/in/vladyslav-hunchak-71847a218" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="../Vladyslav-Hunchak-Resume-UA.pdf" target="_blank" rel="noopener">Резюме (PDF)</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Владислав Гунчак · Зображення ігор належать їхнім видавцям і взяті зі сторінок у Steam</div>
+</footer>
+
+<script src="../assets/main.js"></script>
+
+</body>
+</html>
